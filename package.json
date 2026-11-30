@@ -1,0 +1,18 @@
+{
+  "name": "Catálogo de filmes",
+  "version": "1.0.0",
+  "description": "Trabalho com tabelas e iframe, apartir da criação de um catálogo de filmes",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "table",
+    "iframe"
+  ],
+  "github": "https://github.com/MiguelFreire-cmd/display",
+  "author": "Freire",
+  "license": "ISC"
+}
