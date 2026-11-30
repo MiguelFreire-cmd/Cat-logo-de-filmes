@@ -18,3 +18,10 @@
     width: 100%;
     height: auto;
 }
+
+.main-table{
+    border:2px solid #FF4D6D
+}
+.main-table th{
+    border:2px solid #FF4D6D;
+}

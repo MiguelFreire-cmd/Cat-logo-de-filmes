@@ -10,7 +10,10 @@
     "html",
     "css",
     "table",
-    "iframe"
+    "iframe",
+    "acessibilidade",
+    "filmes",
+    "catálogo"
   ],
   "github": "https://github.com/MiguelFreire-cmd/display",
   "author": "Freire",
