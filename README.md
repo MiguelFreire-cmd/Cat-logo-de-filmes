@@ -1,76 +1,48 @@
-🎬 Catálogo de Filmes
+# 🎬 Catálogo de Filmes
 
-Projeto desenvolvido com o objetivo de praticar e aprofundar conhecimentos em HTML5 e CSS3, focando na estruturação semântica de tabelas (<table>), incorporação de mídia externa (<iframe> e <audio>) e boas práticas de acessibilidade na web.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen?style=for-the-badge)
 
-📋 Sobre o Projeto
+## 1. Sobre o Projeto
 
-A aplicação consiste em uma página web responsiva que exibe uma lista de lançamentos cinematográficos futuros, apresentando informações detalhadas sobre cada obra, além de uma seção especial no rodapé dedicada ao Filme em Destaque.
+Este projeto foi desenvolvido como parte da minha jornada prática de aprendizado em desenvolvimento front-end, aplicando na prática conceitos fundamentais de estruturação web, tabelas de dados, incorporação de mídia e acessibilidade. Como estudante de Desenvolvimento de Sistemas, meu objetivo com esta aplicação foi consolidar o domínio das tecnologias base da web, construindo uma interface organizada, funcional e acessível sem depender de bibliotecas ou frameworks externos[cite: 7, 8].
 
-Funcionalidades e Recursos
+---
 
-Tabela Principal de Lançamentos: Organização clara contendo cartaz, sinopse, trailer oficial, elenco principal, data de estreia, status de exibição e audiodescrição da sinopse.
+## 2. O que o Projeto Faz
 
-Mídia Integrada: Trailers incorporados diretamente do YouTube via <iframe> e players nativos de áudio (<audio>) para acessibilidade.
+A aplicação apresenta um **catálogo interativo de lançamentos do cinema**, estruturado de forma tabular para facilitar a leitura e a comparação entre os títulos[cite: 7]. Na página, o usuário encontra:
 
-Filme em Destaque: Seção dedicada no rodapé (<footer>) destacando o lançamento principal.
+* **Cabeçalho informativo:** Apresentação direta do propósito da aplicação e das categorias exibidas[cite: 7].
+* **Catálogo principal:** Tabela estruturada contendo **cartaz oficial, sinopse completa, trailer incorporado do YouTube, elenco principal, data de estreia, período em cartaz e sinopse narrada em áudio** para os filmes *Jogos Vorazes: Amanhecer na Colheita*, *Os Farofeiros 3* e *Duna: Parte Três*[cite: 7].
+* **Seção de Destaque:** Área dedicada no rodapé (`<footer>`) evidenciando o lançamento principal (*Vingadores: Doutor Destino*) com os mesmos recursos multimídia[cite: 7].
 
-Acessibilidade: Uso de atributos aria-label e textos alternativos (alt) descritivos nas imagens.
+---
 
-🎥 Filmes no Catálogo
+## 3. Tecnologias e Tomada de Decisão
 
-Jogos Vorazes: Amanhecer na Colheita (Estreia: 19 de novembro de 2026)
+* **HTML5**
+* **CSS3** (`./src/css/style.css`)[cite: 7]
 
-Os Farofeiros 3 (Estreia: 5 de novembro de 2026)
+**Por que construir com base nativa?**
+Optei por desenvolver este projeto utilizando exclusivamente HTML5 e CSS3 puros para demonstrar domínio real dos fundamentos da web. Ao evitar frameworks neste estágio, garanto um código leve, de carregamento rápido, com zero dependências externas e total controle sobre a estrutura do DOM e a estilização dos elementos.
 
-Duna: Parte Três (Estreia: 17 de dezembro de 2026)
+---
 
-Vingadores: Doutor Destino (Filme em Destaque — Estreia: 16 de dezembro de 2026)
+## 4. Boas Práticas (HTML Semântico e aria-label)
 
-🛠️ Tecnologias Utilizadas
+Durante o desenvolvimento, priorizei a qualidade estrutural do código pensando tanto em mecanismos de busca (SEO) quanto na experiência de usuários que utilizam tecnologias assistivas:
 
-HTML5: Estruturação semântica (<header>, <main>, <table>, <footer>, <iframe>, <audio>).
+* **HTML Semântico:** Utilizei tags com significado claro (`<header>`, `<main>`, `<table>`, `<thead>`, `<tbody>`, `<th>`, `<td>` e `<footer>`) para definir a hierarquia real da informação, facilitando a indexação e a manutenção do código[cite: 7].
+* **Acessibilidade com `aria-label` e atributos descritivos:** Apliquei o atributo `aria-label` para identificar regiões e elementos para leitores de tela (como o cabeçalho da tabela principal, a tabela de destaque e os frames de vídeo)[cite: 7]. Além disso, todas as imagens possuem textos alternativos (`alt`) descritivos, os `<iframe>` contam com atributos `title` específicos para cada trailer e os players `<audio>` oferecem alternativa sonora às sinopses escritas[cite: 7].
 
-CSS3: Estilização, layout e responsividade dos elementos da tabela.
+---
 
-📁 Estrutura de Pastas
+## 5. Como Executar Localmente
 
-📦 catalogo-de-filmes
- ┣ 📂 src
- ┃ ┣ 📂 audio
- ┃ ┃ ┣ 📜 audio_sinopse_duna.mp3
- ┃ ┃ ┣ 📜 audio_sinopse_farofeiros.mp3
- ┃ ┃ ┣ 📜 audio_sinopse_jogos_vorazes.mp3
- ┃ ┃ ┗ 📜 sinopse_vingadores.mp3
- ┃ ┣ 📂 css
- ┃ ┃ ┗ 📜 style.css
- ┃ ┗ 📂 img
- ┃   ┣ 📜 Duna_poster.jpg
- ┃   ┣ 📜 Jogos_Vorazes_poster.jpg
- ┃   ┣ 📜 Os_farofeiros_poster.jpg
- ┃   ┗ 📜 Vingadores_poster.webp
- ┣ 📜 package.json
- ┣ 📜 projeto_catalogo.html
- ┗ 📜 README.md
+Para visualizar e testar o projeto na sua máquina, siga os passos abaixo:
 
-
-🚀 Como Executar o Projeto
-
-Faça o clone deste repositório:
-
-git clone https://github.com/MiguelFreire-cmd/display.git
-
-
-Acesse a pasta do projeto:
-
-cd display
-
-
-Abra o arquivo projeto_catalogo.html diretamente no seu navegador de preferência (ou utilize a extensão Live Server no VS Code).
-
-👨‍💻 Autor
-
-Desenvolvido por Freire — GitHub
-
-📄 Licença
-
-Este projeto está sob a licença ISC.
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/MiguelFreire-cmd/display.git](https://github.com/MiguelFreire-cmd/display.git)
