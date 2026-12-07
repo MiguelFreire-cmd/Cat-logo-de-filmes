@@ -9,36 +9,46 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    border-bottom: 5px solid #410718;
+    border-bottom: 5px solid var(--border-color);
     border-radius: 1rem;
-    background-color: #C9184A;
-    color: white;
-    box-shadow: 0 4px 10px#410718;
+    background-color: var(--bg-primary-color);
+    color: var(--text-color);
+    box-shadow: 0 4px 10px var(--shadow-card);
 }
+
 
 .main-table{
     width: 100%;
     height: auto;
+    border-collapse: collapse;
+    border-spacing: 0;
 }
 
 
 .table-filmes__cabeçalho th,td{
-    background-color: #FF758F;
-    color: white;
+    background-color: var(--bg-secundary-color);
+    color: var(--text-color);
     padding: 1rem;
+
 }
 
 .table-filmes__cabeçalho{
     text-align: center;
-    background-color: #FF4D6D;
-    color: white;
-    width: 200px;
+    background-color: var(--bg-primary-color);
+    color: var(--text-color);
     justify-content: center;
+
+
 
 }
 
+.table-filmes__cabeçalho td{
+    display: flex;
+    flex-direction: column;
+}
+
 .cartaz{
-    width: 100%;
+    width: 16rem;
     object-fit: cover;
 
     transition:0.3 ease;
@@ -46,16 +56,16 @@
 
 .cartaz:hover{
     transform: scale(1.05);
-    background-color: #FF4D6D;
+    background-color: var(--bg-secundary-color);
     border-radius: 20px;
-    box-shadow: 0 4px 10px#410718;
+    box-shadow: 0 4px 10px var(--shadow-card);
 
 }
 footer{
     transition:0.3 ease;
-    background-color: #C9184A;
+    background-color: var(--bg-primary-color);
     border-radius: 20px;
-    box-shadow: 0 4px 10px#410718;
+    box-shadow: 0 4px 10px var(--shadow-card);
 }
 
 footer:hover{
@@ -63,7 +73,7 @@ footer:hover{
 }
 
 footer h2{
-    color: white;
-    background-color: #FF4D6D;
+    color: var(--text-color);
+    background-color: var(--bg-secundary-color);
     border-radius: 1rem;
 }
