@@ -36,7 +36,6 @@
 .table-filmes__cabeçalho th,td{
     color: var(--text-color);
     padding: 1rem;
-    width: 800px;
 }
 
 .table-filmes__cabeçalho{
@@ -102,12 +101,15 @@ footer{
     background-color: var(--bg-primary-color);
     border-radius: 20px;
     box-shadow: 0 4px 10px var(--shadow-card);
+    border: 2px solid;
 
 }
 .table-footer{
     border-collapse: collapse;
     border-spacing: 0;
     margin: 2rem;
+    width: 98%;
+    border: 5rem var(--border-color);
 }
 
 footer tr{
