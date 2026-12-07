@@ -109,7 +109,7 @@ footer{
     border-spacing: 0;
     margin: 2rem;
     width: 98%;
-    border: 5rem var(--border-color);
+    border: 2px solid var(--border-color);
 }
 
 footer tr{
