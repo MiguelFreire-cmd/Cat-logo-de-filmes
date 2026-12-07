@@ -17,18 +17,21 @@
 }
 
 
-.main-table{
+.main-table,
+.table-footer{
     width: 100%;
     height: auto;
     border-collapse: collapse;
     border-spacing: 0;
+    align-items: center;
+    vertical-align: middle;
 }
 
 
 .table-filmes__cabeçalho th,td{
     color: var(--text-color);
     padding: 1rem;
-
+    width: 800px;
 }
 
 .table-filmes__cabeçalho{
@@ -37,22 +40,29 @@
     color: var(--text-color);
     justify-content: center;
 
-
-
 }
 .main-table tbody tr:nth-child(1) td {
     background-color: var(--bg-secundary-color);
 }
 
-/* Linha 2 - Todas as células (td) dela */
 .main-table tbody tr:nth-child(2) td {
     background-color: var(--bg-tertiary-color);
 }
-
-/* Linha 3 - Todas as células (td) dela */
 .main-table tbody tr:nth-child(3) td {
     background-color: var(--bg-primary-color);
 }
+
+.main-table tbody td:nth-child(2) {
+    width: 280rem;
+}
+
+.main-table tbody tr:nth-child(2) td {
+    background-color: var(--bg-tertiary-color);
+}
+.main-table tbody tr:nth-child(3) td {
+    background-color: var(--bg-primary-color);
+}
+
 .table-filmes__cabeçalho td{
     display: flex;
     flex-direction: column;
@@ -98,3 +108,4 @@ footer h2{
     background-color: var(--bg-secundary-color);
     border-radius: 1rem;
 }
+
