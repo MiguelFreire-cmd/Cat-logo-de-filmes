@@ -23,7 +23,12 @@
     height: auto;
     border-collapse: collapse;
     border-spacing: 0;
-    align-items: center;
+}
+
+.main-table th,
+.main-table td,
+.table-footer td {
+    text-align: center;
     vertical-align: middle;
 }
 
@@ -52,16 +57,27 @@
     background-color: var(--bg-primary-color);
 }
 
-.main-table tbody td:nth-child(2) {
-    width: 280rem;
-}
 
-.main-table tbody tr:nth-child(2) td {
-    background-color: var(--bg-tertiary-color);
-}
-.main-table tbody tr:nth-child(3) td {
-    background-color: var(--bg-primary-color);
-}
+.main-table th:nth-child(1),
+.table-footer td:nth-child(1) { width: 12%; }
+
+.main-table th:nth-child(2),
+.table-footer td:nth-child(2) { width: 24%; }
+
+.main-table th:nth-child(3),
+.table-footer td:nth-child(3) { width: 19%; }
+
+.main-table th:nth-child(4),
+.table-footer td:nth-child(4) { width: 14%; }
+
+.main-table th:nth-child(5),
+.table-footer td:nth-child(5) { width: 10%; }
+
+.main-table th:nth-child(6),
+.table-footer td:nth-child(6) { width: 9%; }
+
+.main-table th:nth-child(7),
+.table-footer td:nth-child(7) { width: 12%; }
 
 .table-filmes__cabeçalho td{
     display: flex;
